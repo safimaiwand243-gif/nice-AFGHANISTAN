@@ -1,0 +1,188 @@
+@media (max-width: 768px) { #logo, .lit, #search { width: 90% !important; margin-left: auto !important; margin-right: auto !important; } }
+
+
+#logo{
+  margin-left: 40% ;
+  margin-right: 40%;
+  margin-top: 10px;
+  background-color: darkred;
+width: 15%;
+background-color: darkred;
+color: white;
+
+}
+
+
+#title{
+  background-color: darkred;
+  font-size: 40px;
+text-align: center;
+border-radius: 33px;
+
+
+}
+
+#homo{
+  color: red;
+}
+
+
+#headings{
+
+  font-size: 15px;
+  margin-left: 5%;
+  margin-right: 5%;
+background-color: white;
+text-align: center; 
+
+border-radius: 33px;
+margin-top: 15px;
+
+}
+
+
+#search{
+  margin-top: 20px;
+  height: 30px;
+  width: 80%;
+  margin-left: 9%;
+  margin-right: 9%;
+  border-radius: 33px;
+}
+a{
+  text-decoration: none;
+}
+
+
+.link{
+
+  color: black;
+border: 14px;
+background-color: white;
+margin-top: -125px;
+margin-left: 5%;
+margin-right: 5%;
+font-size: 15px;
+width: 95%; 
+
+
+
+
+}
+
+#all{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 10px;
+   width: 100%;
+
+}
+
+
+.photo{
+  margin-top: 3%;
+ width: 150px;
+height: 150px;
+object-fit: cover;
+margin-right:6%;
+margin-left: 2%;
+border-radius: 15px;
+
+}
+
+
+
+#main{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 230px;
+font-size: 15px;
+text-align: center;
+
+margin-left: 2%;
+
+}
+
+
+
+
+ 
+.lit{
+  background-color: ghostwhite;
+  width: 40%;
+  height: 50%;
+  margin-top: 5%;
+  border-radius: 22px;
+  text-align: center;
+border: 10px;
+border-color: black;
+margin-left: 2%;
+
+}
+
+
+
+#mains{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 200px;
+}
+
+
+
+
+#foot{
+  width: 90%;
+  margin-left:5% ;
+margin-right: 5%;
+
+
+  height: 50%;
+}
+
+
+#footD{
+  font-size: 45px;
+  margin-top: 5%;
+  text-align: center;
+}
+
+
+
+ #topics {
+  display: flex;
+  flex-wrap: nowrap; /* Keeps them on one line */
+  gap: 20px;          /* Space between the boxes */
+  overflow-x: auto;   /* Allows horizontal scrolling if needed */
+  padding: 20px;
+}
+
+.topic {
+  flex: 0 0 300px; /* Fixed width */
+  padding: 20px;
+  color: #fff;     /* White text for contrast */
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  
+}
+
+/* Give each one a different background color */
+.topic:nth-child(1) {
+  background-color: #ff6b6b;
+}
+
+.topic:nth-child(2) {
+  background-color: #4ecdc4;
+}
+
+.topic:nth-child(3) {
+  background-color: #ffb703;
+}
+
+.topic:nth-child(4) {
+  background-color: #6a4c93;
+}
+
+.topic:nth-child(5) {
+  background-color: #219ebc;
+}
